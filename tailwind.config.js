@@ -1,0 +1,1 @@
+module.exports = { content: ['./app/**/*.{js,jsx}', './components/**/*.{js,jsx}', './context/**/*.{js,jsx}'], theme: { extend: { colors: { ink: '#090909', paper: '#F7F7F4', gold: '#F5C518' }, fontFamily: { sans: ['Arial', 'Helvetica', 'sans-serif'] }, boxShadow: { soft: '0 18px 60px rgba(0,0,0,.08)' } } }, plugins: [] };
