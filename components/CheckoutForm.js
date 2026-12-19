@@ -7,14 +7,13 @@ const PAYMENT_LINK = process.env.NEXT_PUBLIC_STRIPE_PAYMENT_LINK || "https://buy
 
 export default function CheckoutForm() {
   const { cart } = useShop();
-  let total = Math.round(cart.reduce((sum, item) => sum + item.price * item.quantity, 0) * 100);
   const [email, setEmail] = useState("");
   const submit = async (e) => {
     e.preventDefault();
     if (!cart.length) return toast.error("Your bag is empty.");
     try {
       const url = new URL(PAYMENT_LINK);
-      url.searchParams.set("prefilled_amount", total);
+      url.searchParams.set("prefilled_email", email.trim());
       window.location.assign(url.toString());
     } catch { toast.error("The Stripe payment link is invalid. Please contact the store."); }
   };

@@ -20,6 +20,7 @@ A responsive guest-shopping storefront built with Next.js 15 App Router, JavaScr
    npm run dev
    ```
 6. Visit http://localhost:3000.
+7. Check the code with `npm run lint` and verify a production build with `npm run build`.
 
 The store catalog is loaded live from https://fakestoreapi.com. Cart and wishlist data persist in the browser's LocalStorage.
 
